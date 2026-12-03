@@ -3,18 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Not found · Artlapse</title>
+<meta name="robots" content="noindex">
+<title>404 Not Found · Artlapse</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 16px; box-sizing: border-box; text-align: center; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  h1 { margin: 0 0 8px; font-size: 1.4rem; }
+  /* The design language's paper, muted text and ink, light and dark. */
+  :root { color-scheme: light dark; --paper: oklch(99% 0.003 240); --muted: oklch(50% 0.03 240); --ink: oklch(39% 0.053 240); }
+  @media (prefers-color-scheme: dark) { :root { --paper: oklch(18.5% 0.022 245); --muted: oklch(70% 0.025 240); --ink: oklch(80% 0.045 240); } }
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 16px; box-sizing: border-box; background: var(--paper); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
   p { margin: 0; }
+  .code { font: 500 17px ui-monospace, "SFMono-Regular", Menlo, monospace; color: var(--muted); }
+  a { color: var(--ink); text-underline-offset: 2px; }
 </style>
 </head>
 <body>
-<h1>Not found</h1>
-<p>Nothing lives at this address. <a href="/">Open Artlapse</a>.</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 38 35" width="104" height="96" role="img" aria-label="404 Not Found"><!-- tintan.do's waterbomb square almost torn in two: tools/torn-logo/make.py in tintan-do-site --><clipPath id="torn-l"><path d="M-2 -2 L16 -2 L16.0 1.0 L17.6 3.6 L14.6 7.8 L17.4 12.0 L14.8 16.4 L17.2 20.6 L16.0 25.5 L16 34 L-2 34Z"/></clipPath><clipPath id="torn-r"><path d="M34 -2 L16 -2 L16.0 1.0 L17.6 3.6 L14.6 7.8 L17.4 12.0 L14.8 16.4 L17.2 20.6 L16.0 25.5 L16 34 L34 34Z"/></clipPath><g transform="rotate(-6 16 25.5)"><g clip-path="url(#torn-l)"><path d="M1 1H31L16 16Z" fill="#dae9ff"/><path d="M31 1V31L16 16Z" fill="#eee2fe"/><path d="M31 31H1L16 16Z" fill="#fae1b8"/><path d="M1 31V1L16 16Z" fill="#caf1f0"/><g fill="none" stroke="#29495f" stroke-linecap="square"><path d="M1 1L31 31M31 1L1 31" stroke-width="0.45"/><path d="M16 1V31M1 16H31" stroke-width="0.35" stroke-dasharray="1.4 1" stroke-dashoffset="0.7"/><rect x="1" y="1" width="30" height="30" stroke-width="0.65"/></g></g><path d="M16.0 1.0 L17.6 3.6 L14.6 7.8 L17.4 12.0 L14.8 16.4 L17.2 20.6 L16.0 25.5" fill="none" stroke="#29495f" stroke-width="0.45" stroke-linejoin="miter"/></g><g transform="rotate(6 16 25.5)"><g clip-path="url(#torn-r)"><path d="M1 1H31L16 16Z" fill="#dae9ff"/><path d="M31 1V31L16 16Z" fill="#eee2fe"/><path d="M31 31H1L16 16Z" fill="#fae1b8"/><path d="M1 31V1L16 16Z" fill="#caf1f0"/><g fill="none" stroke="#29495f" stroke-linecap="square"><path d="M1 1L31 31M31 1L1 31" stroke-width="0.45"/><path d="M16 1V31M1 16H31" stroke-width="0.35" stroke-dasharray="1.4 1" stroke-dashoffset="0.7"/><rect x="1" y="1" width="30" height="30" stroke-width="0.65"/></g></g><path d="M16.0 1.0 L17.6 3.6 L14.6 7.8 L17.4 12.0 L14.8 16.4 L17.2 20.6 L16.0 25.5" fill="none" stroke="#29495f" stroke-width="0.45" stroke-linejoin="miter"/></g></svg>
+<p class="code">404 Not Found</p>
+<p><a href="/">Open Artlapse</a></p>
 </body>
 </html>
